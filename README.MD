@@ -1,5 +1,7 @@
 # DecoupleNet: A Lightweight Backbone Network with Efficient Feature Decoupling for Remote Sensing Visual Tasks [TGRS 2024]
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 This is the official Pytorch/Pytorch implementation of the paper: <br/>
 > [**DecoupleNet: A Lightweight Backbone Network with Efficient Feature Decoupling for Remote Sensing Visual Tasks**](https://ieeexplore.ieee.org/document/10685518)
 
