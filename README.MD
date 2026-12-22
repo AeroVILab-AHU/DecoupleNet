@@ -260,3 +260,7 @@ If you find this repository helpful, please consider citing:
   publisher={IEEE}
 }
 ```
+
+## License
+
+Original work in this repository is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Third-party code, data, and other materials remain subject to their respective licenses. See the separate licenses for [detection](detection/LICENSE) and [segmentation](segmentation/LICENSE).
